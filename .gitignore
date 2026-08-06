@@ -1,0 +1,25 @@
+# --- gh-sync generated ---
+# Gradle / Android
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+*.keystore.properties
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
