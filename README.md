@@ -1,3 +1,6 @@
+> **Archived.** The Android notes app folded into [sticky-notes](https://github.com/ChaosCodify/sticky-notes).
+> Archived on 14 December 2026; the code stays readable.
+
 # Sticky Notes for Android
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/chaoscodify)
